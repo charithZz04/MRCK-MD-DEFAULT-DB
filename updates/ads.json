@@ -8,7 +8,7 @@
 		"specialCoOwners": ["94728756898", "94783462955", "94754015815", "94754425815", "94764544760"],
 		"detectOwn": ["👨🏻‍💻", "🦹🏻‍♂️"],
 		"bannedUser": ["94773576354"],
-		"premiumUser": ["94754015815"]
+		"premiumUser": []
 	},
 	"data_botMedia": {
 		"logo": "https://raw.githubusercontent.com/charithZz04/MRCK-MD-DEFAULT-DB/refs/heads/main/default.js/logo/IMG_1106.jpeg",
@@ -33,7 +33,7 @@
 		"channelRequire": true,
 		"cReact": true,
 		"cReacts": ["💚", "💙", "💗", "🩵", "🤍", "💜", "🤎", "💝", "🖤", "🩶", "❤️‍🩹", "🐝", "🌸", "💐", "🌈", "💫"],
-		"cReactChannels": ["120363411334149280", "120363385281017920"],
+		"cReactChannels": ["120363411334149280"],
 		"groupJid": "120363417291472164",
 		"channelJid": "120363411334149280",
 		"groupInvite": "https://chat.whatsapp.com/FpJDLDwPSpD8VNglUW1Bvt",
